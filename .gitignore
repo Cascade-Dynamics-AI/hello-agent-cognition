@@ -1,0 +1,6 @@
+.env
+node_modules/
+__pycache__/
+*.pyc
+examples/05_intermittent_spine/spine-checkpoint.json
+results/
