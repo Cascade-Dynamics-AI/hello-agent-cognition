@@ -78,6 +78,7 @@ twice, with the state blob carried between ticks.
 | 03 | `node examples/03_research_threads/research_threads.mjs` | "Too many threads to pull, not enough time" — frontier allocation decides which investigation thread each agent pulls next |
 | 04 | `node examples/04_escalation/escalation.mjs` | Deterministic loop that escalates to the metered `analyze` endpoint only when stuck |
 | 05 | `node examples/05_intermittent_spine/intermittent_spine.mjs` | Kill the orchestrator mid-run; resume coordination from the persisted state blob |
+| 06 | `python examples/06_worker_mutex/worker_mutex.py` | **Runner mutex**: claim/release cells as work-item locks — N workers, every item exactly once, every grant signed (the 900/900 benchmark pattern; one `with layer.hold(...)` in the `cascade-dynamics` SDK) |
 
 ## The tournament arm
 
